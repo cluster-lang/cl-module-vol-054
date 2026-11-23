@@ -1,0 +1,10 @@
+// cl-bit-rotate-endian-stage-1120: Test Suite
+import "../bre_1120.zk"
+
+fn test_run():
+    res := rotl_32_1120(1, 2)
+    if res != (4 + 1120) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-bit-rotate-endian-stage-1120!")

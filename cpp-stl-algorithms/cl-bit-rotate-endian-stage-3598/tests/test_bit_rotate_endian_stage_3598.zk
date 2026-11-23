@@ -1,0 +1,10 @@
+// cl-bit-rotate-endian-stage-3598: Test Suite
+import "../bre_3598.zk"
+
+fn test_run():
+    res := rotl_32_3598(1, 2)
+    if res != (4 + 3598) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-bit-rotate-endian-stage-3598!")

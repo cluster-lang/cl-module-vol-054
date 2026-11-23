@@ -1,0 +1,10 @@
+// cl-bit-rotate-endian-stage-443: Test Suite
+import "../bre_443.zk"
+
+fn test_run():
+    res := rotl_32_443(1, 2)
+    if res != (4 + 443) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-bit-rotate-endian-stage-443!")

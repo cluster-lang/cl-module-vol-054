@@ -1,0 +1,10 @@
+// cl-bit-rotate-endian-stage-264: Test Suite
+import "../bre_264.zk"
+
+fn test_run():
+    res := rotl_32_264(1, 2)
+    if res != (4 + 264) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-bit-rotate-endian-stage-264!")

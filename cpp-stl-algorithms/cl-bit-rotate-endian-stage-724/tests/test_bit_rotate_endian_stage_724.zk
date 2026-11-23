@@ -1,0 +1,10 @@
+// cl-bit-rotate-endian-stage-724: Test Suite
+import "../bre_724.zk"
+
+fn test_run():
+    res := rotl_32_724(1, 2)
+    if res != (4 + 724) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-bit-rotate-endian-stage-724!")

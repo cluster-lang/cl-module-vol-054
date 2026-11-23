@@ -1,0 +1,10 @@
+// cl-bit-rotate-endian-stage-476: Test Suite
+import "../bre_476.zk"
+
+fn test_run():
+    res := rotl_32_476(1, 2)
+    if res != (4 + 476) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-bit-rotate-endian-stage-476!")

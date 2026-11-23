@@ -1,0 +1,10 @@
+// cl-bit-rotate-endian-stage-1014: Test Suite
+import "../bre_1014.zk"
+
+fn test_run():
+    res := rotl_32_1014(1, 2)
+    if res != (4 + 1014) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-bit-rotate-endian-stage-1014!")

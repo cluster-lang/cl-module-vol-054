@@ -1,0 +1,10 @@
+// cl-bit-rotate-endian-stage-2219: Test Suite
+import "../bre_2219.zk"
+
+fn test_run():
+    res := rotl_32_2219(1, 2)
+    if res != (4 + 2219) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-bit-rotate-endian-stage-2219!")

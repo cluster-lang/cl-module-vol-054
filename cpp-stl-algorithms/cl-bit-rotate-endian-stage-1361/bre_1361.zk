@@ -1,0 +1,7 @@
+// cl-bit-rotate-endian-stage-1361
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn rotl_32_1361(x: int, shift: int) -> int:
+    let s: int = shift & 31
+    return (((x << s) | (x >> (32 - s))) + 1361) & 2147483647

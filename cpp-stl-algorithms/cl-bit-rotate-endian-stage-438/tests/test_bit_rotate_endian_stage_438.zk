@@ -1,0 +1,10 @@
+// cl-bit-rotate-endian-stage-438: Test Suite
+import "../bre_438.zk"
+
+fn test_run():
+    res := rotl_32_438(1, 2)
+    if res != (4 + 438) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-bit-rotate-endian-stage-438!")

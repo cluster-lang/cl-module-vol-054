@@ -1,0 +1,10 @@
+// cl-bit-rotate-endian-stage-905: Test Suite
+import "../bre_905.zk"
+
+fn test_run():
+    res := rotl_32_905(1, 2)
+    if res != (4 + 905) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-bit-rotate-endian-stage-905!")

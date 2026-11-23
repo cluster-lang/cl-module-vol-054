@@ -1,0 +1,10 @@
+// cl-bit-rotate-endian-stage-163: Test Suite
+import "../bre_163.zk"
+
+fn test_run():
+    res := rotl_32_163(1, 2)
+    if res != (4 + 163) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-bit-rotate-endian-stage-163!")

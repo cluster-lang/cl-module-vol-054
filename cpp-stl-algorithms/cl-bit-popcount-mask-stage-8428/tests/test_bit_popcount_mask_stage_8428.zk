@@ -1,0 +1,11 @@
+// cl-bit-popcount-mask-stage-8428: Test Suite
+import "../bpc_8428.zk"
+
+fn test_run():
+    res := popcount_pair_step_8428(3)
+    let exp: int = ((3 & 1431655765) + ((3 >> 1) & 1431655765) + 8428) & 2147483647
+    if res != exp: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-bit-popcount-mask-stage-8428!")

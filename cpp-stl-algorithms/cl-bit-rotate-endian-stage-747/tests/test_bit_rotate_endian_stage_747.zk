@@ -1,0 +1,10 @@
+// cl-bit-rotate-endian-stage-747: Test Suite
+import "../bre_747.zk"
+
+fn test_run():
+    res := rotl_32_747(1, 2)
+    if res != (4 + 747) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-bit-rotate-endian-stage-747!")

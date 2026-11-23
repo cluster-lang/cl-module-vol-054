@@ -1,0 +1,10 @@
+// cl-bit-rotate-endian-stage-2132: Test Suite
+import "../bre_2132.zk"
+
+fn test_run():
+    res := rotl_32_2132(1, 2)
+    if res != (4 + 2132) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-bit-rotate-endian-stage-2132!")

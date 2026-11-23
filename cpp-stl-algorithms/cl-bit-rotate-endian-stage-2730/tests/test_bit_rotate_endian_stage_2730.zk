@@ -1,0 +1,10 @@
+// cl-bit-rotate-endian-stage-2730: Test Suite
+import "../bre_2730.zk"
+
+fn test_run():
+    res := rotl_32_2730(1, 2)
+    if res != (4 + 2730) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-bit-rotate-endian-stage-2730!")

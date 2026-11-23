@@ -1,0 +1,10 @@
+// cl-bit-rotate-endian-stage-394: Test Suite
+import "../bre_394.zk"
+
+fn test_run():
+    res := rotl_32_394(1, 2)
+    if res != (4 + 394) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-bit-rotate-endian-stage-394!")

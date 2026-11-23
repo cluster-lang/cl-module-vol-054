@@ -1,0 +1,10 @@
+// cl-bit-rotate-endian-stage-1929: Test Suite
+import "../bre_1929.zk"
+
+fn test_run():
+    res := rotl_32_1929(1, 2)
+    if res != (4 + 1929) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-bit-rotate-endian-stage-1929!")
